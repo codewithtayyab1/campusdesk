@@ -126,4 +126,4 @@ curl -s -X POST http://localhost:8741/api/auth/login \
   -d '{"email":"demo@campusdesk.app","password":"demo1234"}'
 ```
 
-The printable project report is [docs/CampusDesk-Project-Report.docx](docs/CampusDesk-Project-Report.docx). Fill the cover blanks, then print it. The study sheet for the oral exam is [docs/CampusDesk-Viva-Guide.docx](docs/CampusDesk-Viva-Guide.docx). A shorter design note is in [docs/PROJECT.md](docs/PROJECT.md).
+A shorter design note is in [docs/PROJECT.md](docs/PROJECT.md).
