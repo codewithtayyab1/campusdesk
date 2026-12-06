@@ -126,4 +126,4 @@ curl -s -X POST http://localhost:8741/api/auth/login \
   -d '{"email":"demo@campusdesk.app","password":"demo1234"}'
 ```
 
-More context for a report or a viva is in [docs/PROJECT.md](docs/PROJECT.md).
+The printable project report is [docs/CampusDesk-Project-Report.docx](docs/CampusDesk-Project-Report.docx). Fill the cover blanks, then print it. A shorter note for a viva is in [docs/PROJECT.md](docs/PROJECT.md).
