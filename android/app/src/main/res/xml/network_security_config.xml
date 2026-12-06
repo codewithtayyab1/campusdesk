@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- The lab server speaks plain HTTP on the campus LAN. Do not ship this flag to a public host. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
